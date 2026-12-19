@@ -11,6 +11,7 @@ public:
             dfs(grid, i_, j_);
         }
     }
+
     int numIslands(vector<vector<char>>& grid) {
         if(grid.size() == 0)
             return 0;

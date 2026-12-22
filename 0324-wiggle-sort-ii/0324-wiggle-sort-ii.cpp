@@ -13,7 +13,5 @@ public:
                 nums[i]=temp[right--];
             }
         }
-        
-        
     }
 };

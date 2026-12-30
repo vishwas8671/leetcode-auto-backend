@@ -11,6 +11,7 @@ public:
             }
             return true;
         };
+        
         int ans = INT_MAX;
         if (check(1)) {
             ans = min(ans, zero);
